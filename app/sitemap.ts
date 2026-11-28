@@ -11,6 +11,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: "https://jweii.com/", lastModified: last, changeFrequency: "monthly", priority: 1 },
     { url: "https://jweii.com/projects/", lastModified: last, changeFrequency: "monthly", priority: 0.9 },
     { url: "https://jweii.com/about-me/", changeFrequency: "yearly", priority: 0.8 },
+    { url: "https://jweii.com/tools/", changeFrequency: "monthly", priority: 0.6 },
     ...projects.map((project) => ({
       url: `https://jweii.com/${project.slug}/`,
       lastModified: project.date || undefined,

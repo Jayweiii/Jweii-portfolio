@@ -7,6 +7,7 @@ import { ThemeToggle } from "@/components/ThemeToggle";
 const NAV = [
   { href: "/projects/", label: "Projects" },
   { href: "/about-me/", label: "About" },
+  { href: "/tools/", label: "Tools" },
 ];
 
 export function SiteHeader({ name, resume }: { name: string; resume: string }) {
@@ -37,18 +38,18 @@ export function SiteHeader({ name, resume }: { name: string; resume: string }) {
                 key={item.href}
                 href={item.href}
                 aria-current={active ? "page" : undefined}
-                className={`flex min-h-12 flex-1 items-center justify-center border-r border-line px-5 font-mono text-xs uppercase tracking-[0.16em] transition-colors sm:flex-none sm:border-l sm:border-r-0 active:bg-paper-2 ${
+                className={`flex min-h-12 flex-1 items-center justify-center border-r border-line px-2 font-mono text-[0.68rem] uppercase tracking-[0.1em] sm:px-5 sm:text-xs sm:tracking-[0.16em] transition-colors sm:flex-none sm:border-l sm:border-r-0 active:bg-paper-2 ${
                   active ? "text-accent" : "hover:text-accent"
                 }`}
               >
-                {active ? <span aria-hidden="true" className="mr-2 h-1.5 w-1.5 rounded-full bg-accent" /> : null}
+                {active ? <span aria-hidden="true" className="mr-1.5 h-1.5 w-1.5 flex-none rounded-full bg-accent sm:mr-2" /> : null}
                 {item.label}
               </Link>
             );
           })}
           <a
             href={resume}
-            className="flex min-h-12 flex-1 items-center justify-center px-5 font-mono text-xs uppercase tracking-[0.16em] transition-colors hover:text-accent active:bg-paper-2 sm:flex-none sm:border-l sm:border-line"
+            className="flex min-h-12 flex-1 items-center justify-center px-2 font-mono text-[0.68rem] uppercase tracking-[0.1em] sm:px-5 sm:text-xs sm:tracking-[0.16em] transition-colors hover:text-accent active:bg-paper-2 sm:flex-none sm:border-l sm:border-line"
           >
             Résumé
             <span aria-hidden="true" className="ml-1.5">
