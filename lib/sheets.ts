@@ -25,6 +25,7 @@ export function sheetIndex(): Record<string, SheetInfo> {
     "/": { title: "General arrangement", dwg: "JW-001" },
     "/projects/": { title: "Parts list", dwg: "JW-002" },
     "/about-me/": { title: "About the author", dwg: "JW-003" },
+    "/tools/": { title: "Tools", dwg: "JW-004" },
   };
   for (const project of getProjects()) {
     index[`/${project.slug}/`] = { title: project.title, dwg: numbers[project.slug] };

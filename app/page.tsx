@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { CellExplorer } from "@/components/CellDrawing";
+import { PowertrainExplorer } from "@/components/PowertrainDrawing";
 import { ProjectCard } from "@/components/ProjectCard";
 import { SectionHead } from "@/components/SectionHead";
 import { getFeaturedProjects, getProjects } from "@/lib/content";
@@ -40,8 +40,7 @@ export default function HomePage() {
               Wei
             </h1>
             <p className="mt-6 max-w-lg text-lg leading-relaxed">
-              I design battery hardware at {profile.company}. Before that I built electric race car packs with Gaucho
-              Racing at UCSB.
+              I design battery hardware at {profile.company}.
             </p>
 
             <dl className="mt-8 max-w-lg border border-line-strong bg-card text-sm">
@@ -64,8 +63,8 @@ export default function HomePage() {
           </div>
 
           <div className="relative flex items-center border-t border-line px-3 pb-6 pt-10 sm:px-6 lg:border-t-0 lg:py-14">
-            <p className="label absolute left-4 top-3 sm:left-6">Detail — the 2170 cell, scale NTS</p>
-            <CellExplorer />
+            <p className="label absolute left-4 top-3 sm:left-6">General arrangement — EV powertrain</p>
+            <PowertrainExplorer />
           </div>
         </div>
       </section>
